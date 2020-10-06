@@ -6,6 +6,9 @@ const web3 = new Web3(
 
 const quorumjs = require("../lib/index.js");
 
+// Call extend to add Quorum into web3 instance
+quorumjs.extend(web3);
+
 const accAddress = "ed9d02e382b34818e88b88a309c7fe71e65f419d";
 
 const signAcct = web3.eth.accounts.decrypt(
@@ -93,7 +96,7 @@ web3.eth.getTransactionCount(`0x${accAddress}`).then(txCount => {
     from: signAcct,
     isPrivate: true,
     privateFrom: "BULeR8JyUWhiuuCMU/HLA0Q5pzkYT+cHII3ZKBey3Bo=",
-    privateFor: ["ROAZBWtSacxXQrOe3FGAqJDyJjFePR5ce4TSIzmJ0Bc="],
+    privateFor: ["oNspPPgszVUFw0qmGFfWwh1uxVUXgvBxleXORHj07g8="],
     nonce: txCount
   });
 
